@@ -1,0 +1,51 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Local Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# OCR & PDF Processing Output (CRITICAL)
+# We ignore these because they contain thousands of heavy images 
+# and temporary text logs generated during the run.
+images/
+temp/
+output/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Excel Export Backups & Finals
+# Usually, you don't want to track the generated data in Git
+*.xlsx
+*.csv
+batch_backup.json
+backup_*.json
+
+# OS Metadata
+.DS_Store
+Thumbs.db
+
+# IDE / Editor folders
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Local Databases (if stored in-project)
+dump/
+data/
+uploads/
